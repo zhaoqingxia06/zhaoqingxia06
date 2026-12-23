@@ -4,6 +4,8 @@
 
 我也喜欢把日常遇到的小麻烦做成工具，把反复用到的产品方法整理成 AI Skills。
 
+**个人网站** · [Tsing Lab ↗](https://zhaoqingxia06.github.io/tsing.lab/)
+
 ### 日常工具
 
 - [ChatNote](https://github.com/zhaoqingxia06/ChatNote) — 在 AI 对话旁打开笔记，摘录有用的回答，随手写下自己的想法。
